@@ -1,0 +1,1953 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stefania Rami | Community Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      /* Paleta: Vino (no bordó), Beige y Blanco */
+      --bg-wine: #6d1b2a;
+      --bg-wine-dark: #541420;
+      --bg-beige: #f5ece2;
+      --surface-white: #ffffff;
+      --beige-soft: #eadbc8;
+      --wine-text: #541420;
+      --text-dark: #2c1c1e;
+      --muted-dark: #685558;
+      --text-light: #ffffff;
+      --muted-light: rgba(245, 236, 226, 0.88);
+      --border-light: rgba(245, 236, 226, 0.22);
+      --border-dark: rgba(109, 27, 42, 0.16);
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --radius: 18px;
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+      --shadow-soft: 0 12px 30px rgba(109, 27, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg-wine);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1140px, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(84, 20, 32, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--surface-white);
+      letter-spacing: 0.02em;
+    }
+
+    .brand span {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--beige-soft);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--bg-beige);
+    }
+
+    .nav-links a:hover {
+      color: var(--surface-white);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-light);
+      color: var(--surface-white);
+      border-radius: 10px;
+      padding: 0.45rem 0.7rem;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Botones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--bg-beige);
+      color: var(--bg-wine-dark);
+    }
+
+    .btn-primary:hover {
+      background: var(--surface-white);
+    }
+
+    .btn-wine {
+      background: var(--bg-wine);
+      color: var(--surface-white);
+    }
+
+    .btn-wine:hover {
+      background: var(--bg-wine-dark);
+    }
+
+    .btn-outline {
+      border-color: var(--bg-beige);
+      color: var(--surface-white);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(245, 236, 226, 0.14);
+    }
+
+    .btn-outline-wine {
+      border-color: var(--bg-wine);
+      color: var(--bg-wine);
+      background: transparent;
+    }
+
+    .btn-outline-wine:hover {
+      background: var(--bg-beige);
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1.1rem;
+      font-size: 0.85rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(3rem, 6vw, 5rem);
+      background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--beige-soft);
+      margin-bottom: 0.8rem;
+    }
+
+    .eyebrow-wine {
+      color: var(--bg-wine);
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      margin-top: 0;
+      line-height: 1.12;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      margin-bottom: 1.1rem;
+      color: var(--surface-white);
+    }
+
+    .hero p {
+      color: var(--muted-light);
+      font-size: 1.04rem;
+      max-width: 56ch;
+      margin: 0 0 1.3rem;
+    }
+
+    .hero-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem 1rem;
+      padding: 0;
+      margin: 0 0 1.9rem;
+      list-style: none;
+      font-size: 0.92rem;
+      color: var(--surface-white);
+    }
+
+    .hero-list li::before {
+      content: "• ";
+      color: var(--beige-soft);
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .hero-photo {
+      aspect-ratio: 4 / 5;
+      border-radius: 26px;
+      background: var(--bg-beige);
+      border: 3px solid var(--bg-beige);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* Secciones */
+    section {
+      padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      margin-bottom: 0.65rem;
+    }
+
+    .section-head p {
+      margin: 0;
+    }
+
+    /* Sobre mí */
+    .about-section {
+      background: var(--bg-beige);
+      color: var(--text-dark);
+    }
+
+    .about-section h2,
+    .about-section h3 {
+      color: var(--bg-wine-dark);
+    }
+
+    .about-text {
+      max-width: 72ch;
+      margin-bottom: 2.5rem;
+      color: var(--muted-dark);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.4rem;
+    }
+
+    .step-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .step-num {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--bg-wine);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .step-card p {
+      margin: 0;
+      color: var(--muted-dark);
+      font-size: 0.94rem;
+    }
+
+    /* Portfolio */
+    .portfolio-section {
+      background: var(--bg-wine);
+      color: var(--text-light);
+    }
+
+    .portfolio-section .section-head h2 {
+      color: var(--surface-white);
+    }
+
+    .portfolio-section .section-head p {
+      color: var(--muted-light);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--bg-beige);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--surface-white);
+      color: var(--surface-white);
+    }
+
+    .filter-btn.active {
+      background: var(--bg-beige);
+      color: var(--bg-wine-dark);
+      border-color: var(--bg-beige);
+      font-weight: 600;
+    }
+
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+
+    .ig-case-card {
+      background: var(--surface-white);
+      color: var(--text-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 22px;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+      gap: clamp(1.5rem, 4vw, 2.75rem);
+      align-items: start;
+    }
+
+    .ig-case-card.is-hidden {
+      display: none;
+    }
+
+    .ig-media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .ig-carousel-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 16px;
+      background: var(--bg-beige);
+      border: 1px solid var(--border-dark);
+      touch-action: pan-y;
+      user-select: none;
+      outline: none;
+    }
+
+    .ig-carousel-track {
+      display: flex;
+      height: 100%;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .ig-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    .ig-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ig-single-image {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-beige);
+    }
+
+    .ig-single-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .ig-reel-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: #1b1013;
+    }
+
+    .ig-reel-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+
+    .ig-story-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 14px;
+      overflow: hidden;
+      background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%);
+      border: 1px solid var(--border-dark);
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.7rem;
+    }
+
+    .ig-story-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ig-story-media.is-empty img {
+      display: none;
+    }
+
+    .ig-story-placeholder {
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--muted-light);
+      font-size: 0.86rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      align-items: center;
+    }
+
+    .ig-story-media:not(.is-empty) .ig-story-placeholder {
+      display: none;
+    }
+
+    .ig-story-file-path {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--surface-white);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+
+    .ig-story-carousel-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border-radius: 14px;
+      background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%);
+      border: 1px solid var(--border-dark);
+      touch-action: pan-y;
+      user-select: none;
+      outline: none;
+      margin-bottom: 0.7rem;
+    }
+
+    .ig-story-carousel-track {
+      display: flex;
+      height: 100%;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .ig-story-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    .ig-story-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ig-story-controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .ig-story-tabs {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .ig-story-tab-btn {
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-dark);
+      background: var(--surface-white);
+      color: var(--bg-wine-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .ig-story-tab-btn[aria-selected="true"] {
+      background: var(--bg-wine);
+      color: var(--surface-white);
+      border-color: var(--bg-wine);
+    }
+
+    .ig-story-box {
+      background: var(--bg-beige);
+      border: 1px solid var(--border-dark);
+      border-radius: 16px;
+      padding: 1rem 1.15rem;
+    }
+
+    .ig-story-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .ig-story-pill {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: var(--bg-wine);
+      color: var(--surface-white);
+    }
+
+    .ig-story-card {
+      background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%);
+      color: var(--surface-white);
+      border-radius: 14px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .ig-story-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted-light);
+    }
+
+    .ig-story-cta {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: var(--bg-beige);
+      color: var(--bg-wine-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .ig-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      background: rgba(109, 27, 42, 0.85);
+      color: #fff;
+      font-size: 1.5rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+
+    .ig-nav-btn:hover {
+      background: var(--bg-wine-dark);
+    }
+
+    .ig-prev { left: 12px; }
+    .ig-next { right: 12px; }
+
+    .ig-counter {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(44, 28, 30, 0.8);
+      backdrop-filter: blur(6px);
+    }
+
+    .ig-dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-top: 0.7rem;
+    }
+
+    .ig-dot {
+      width: 8px;
+      height: 8px;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(109, 27, 42, 0.24);
+      cursor: pointer;
+      transition: width 0.25s ease, background 0.25s ease;
+    }
+
+    .ig-dot[aria-selected="true"] {
+      width: 24px;
+      background: var(--bg-wine);
+    }
+
+    .ig-case-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .ig-case-details h3 {
+      font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+      margin-bottom: 0.2rem;
+      color: var(--bg-wine);
+    }
+
+    .ig-detail-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .ig-detail-copy {
+      background: var(--bg-beige);
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      padding: 1rem 1.15rem;
+      font-size: 0.93rem;
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .ig-detail-copy p {
+      margin: 0;
+    }
+
+    .ig-hashtags {
+      color: var(--bg-wine);
+      font-weight: 600;
+      font-size: 0.88rem;
+      word-break: break-word;
+    }
+
+    .case-block-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--bg-wine);
+      margin: 0 0 0.45rem;
+    }
+
+    .case-bullets {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.91rem;
+      color: var(--text-dark);
+    }
+
+    .case-note {
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--muted-dark);
+      margin: 0.2rem 0 0;
+    }
+
+    .case-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .empty-state {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed var(--border-light);
+      border-radius: 18px;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--bg-beige);
+    }
+
+    .empty-state.visible {
+      display: block;
+    }
+
+    /* Planes */
+    .plans-section {
+      background: var(--bg-beige);
+      color: var(--text-dark);
+    }
+
+    .plans-section h2 {
+      color: var(--bg-wine-dark);
+    }
+
+    .plans-section .section-head p {
+      color: var(--muted-dark);
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-dark);
+      border-radius: 22px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .plan-card.featured {
+      background: var(--bg-wine);
+      color: var(--surface-white);
+      border-color: var(--bg-wine);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card.featured h3,
+    .plan-card.featured .plan-price {
+      color: var(--surface-white);
+    }
+
+    .plan-card.featured p,
+    .plan-card.featured li {
+      color: var(--muted-light);
+    }
+
+    .plan-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background: var(--bg-beige);
+      color: var(--bg-wine-dark);
+      margin-bottom: 0.7rem;
+    }
+
+    .plan-card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 0.4rem;
+      color: var(--bg-wine-dark);
+    }
+
+    .plan-card > p {
+      color: var(--muted-dark);
+      font-size: 0.92rem;
+      margin: 0 0 1.2rem;
+    }
+
+    .plan-price {
+      font-family: var(--font-serif);
+      font-size: 2.15rem;
+      font-weight: 700;
+      color: var(--bg-wine);
+      padding: 0.9rem 0;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .plan-card.featured .plan-price {
+      border-color: var(--border-light);
+    }
+
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      flex: 1;
+    }
+
+    /* Contacto */
+    .contact-section {
+      background: var(--bg-wine);
+      color: var(--text-light);
+    }
+
+    .contact-section .section-head h2 {
+      color: var(--surface-white);
+    }
+
+    .contact-section .section-head p {
+      color: var(--muted-light);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .contact-channels {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .channel-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      color: var(--surface-white);
+    }
+
+    .channel-item strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--beige-soft);
+    }
+
+    .contact-form {
+      background: var(--surface-white);
+      color: var(--text-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 22px;
+      padding: 2rem;
+      display: grid;
+      gap: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--bg-wine-dark);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 0.95rem;
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      font: inherit;
+      background: var(--bg-beige);
+      color: var(--text-dark);
+    }
+
+    .field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-wine-dark);
+      color: var(--bg-beige);
+      padding: 2.75rem 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--surface-white);
+    }
+
+    .footer-copy {
+      width: 100%;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.84rem;
+      color: rgba(245, 236, 226, 0.72);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .ig-case-card,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-grid,
+      .plans-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ig-media-col {
+        max-width: 420px;
+        margin: 0 auto;
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--bg-wine-dark);
+        padding: 1.2rem 1.5rem;
+        border-bottom: 1px solid var(--border-light);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        Stefania Rami
+        <span>Community Manager</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menú" id="menuToggle">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#planes">Planes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Stefania Rami · Community Manager</span>
+          <h1>Transformo ideas en estrategias digitales que conectan marcas con personas.</h1>
+          <p>
+            Ayudo a emprendimientos y marcas a construir una presencia digital profesional, ordenar sus redes sociales y convertir seguidores en oportunidades de venta.
+          </p>
+          <ul class="hero-list">
+            <li>Estrategia de contenidos</li>
+            <li>Gestión de Instagram y Facebook</li>
+            <li>Diseño de publicaciones y Reels</li>
+            <li>Redacción de textos persuasivos</li>
+            <li>Organización y planificación de redes</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">Ver mi portfolio</a>
+            <a href="#planes" class="btn btn-outline">Consultar planes</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="img/foto-perfil.png" alt="Hola, soy Stefania | Community Manager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="about-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-wine">Sobre mí</span>
+          <h2>Detrás de cada marca, hay una historia que merece ser contada.</h2>
+        </div>
+
+        <div class="about-text">
+          <p>
+            ¡Hola! Soy Stefania, Community Manager. Me apasiona la comunicación digital, la creatividad y el desarrollo de estrategias que ayudan a las marcas a crecer en redes sociales.
+          </p>
+          <p>
+            Mi objetivo es acompañar a emprendimientos y negocios a comunicar mejor lo que hacen, conectar con su público y construir una identidad digital coherente y profesional.
+          </p>
+          <p>
+            Trabajo combinando estrategia, creatividad y planificación para que cada contenido tenga un propósito.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01.</span>
+            <h3>Diagnóstico inicial</h3>
+            <p>Analizo tu marca, objetivos, público, competencia y situación actual de tus redes sociales.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02.</span>
+            <h3>Estrategia y creación de contenido</h3>
+            <p>Diseño un calendario de publicaciones y desarrollo contenidos alineados con la identidad y objetivos de tu negocio.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03.</span>
+            <h3>Seguimiento y optimización</h3>
+            <p>Evaluamos resultados mediante métricas, identificamos oportunidades de mejora y ajustamos la estrategia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Trabajos destacados -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Trabajos destacados</span>
+          <h2>Creatividad con estrategia. Contenido con propósito.</h2>
+          <p>Una selección de propuestas y trabajos que reflejan mi enfoque de comunicación digital.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" type="button" data-filter="todos">Todos</button>
+          <button class="filter-btn" type="button" data-filter="carruseles">Carruseles</button>
+          <button class="filter-btn" type="button" data-filter="reels">Reels</button>
+          <button class="filter-btn" type="button" data-filter="grillas">Grillas</button>
+          <button class="filter-btn" type="button" data-filter="antes-despues">Antes y después</button>
+          <button class="filter-btn" type="button" data-filter="historias">Historias</button>
+        </div>
+
+        <div class="projects-list">
+          <!-- Proyecto 1: Carrusel Interactivo 4:5 -->
+          <article class="ig-case-card" id="proyecto-carrusel-skincare" data-category="carruseles">
+            <div class="ig-media-col">
+              <div class="ig-carousel-wrap">
+                <div
+                  class="ig-carousel-viewport"
+                  tabindex="0"
+                  role="region"
+                  aria-roledescription="carrusel"
+                  aria-label="Carrusel de Instagram: Rutina de Skincare en 3 pasos"
+                >
+                  <div class="ig-carousel-track">
+                    <figure class="ig-slide">
+                      <img src="img/slide-1.jpg" alt="Placa 1 de 5: ¿Tu rutina de skincare está completa?" />
+                    </figure>
+                    <figure class="ig-slide">
+                      <img src="img/slide-2.jpg" alt="Placa 2 de 5: Paso 1 - Limpieza" />
+                    </figure>
+                    <figure class="ig-slide">
+                      <img src="img/slide-3.jpg" alt="Placa 3 de 5: Paso 2 - Hidratación" />
+                    </figure>
+                    <figure class="ig-slide">
+                      <img src="img/slide-4.jpg" alt="Placa 4 de 5: Paso 3 - Protección solar" />
+                    </figure>
+                    <figure class="ig-slide">
+                      <img src="img/slide-5.jpg" alt="Placa 5 de 5: Cierre y asesoramiento por MD" />
+                    </figure>
+                  </div>
+
+                  <button type="button" class="ig-nav-btn ig-prev" aria-label="Placa anterior">&#8249;</button>
+                  <button type="button" class="ig-nav-btn ig-next" aria-label="Placa siguiente">&#8250;</button>
+                  <div class="ig-counter" aria-live="polite">1/5</div>
+                </div>
+
+                <div class="ig-dots" role="tablist" aria-label="Ir a placa"></div>
+              </div>
+
+              <div class="ig-story-box" id="historias-1">
+                <div class="ig-story-header">
+                  <span class="ig-detail-label" style="margin:0;">Historias · Secuencia deslizable</span>
+                  <span class="ig-story-pill">3 Historias</span>
+                </div>
+
+                <div class="ig-story-controls-row" role="tablist" aria-label="Elegir historia de skincare">
+                  <div class="ig-story-tabs">
+                    <button type="button" class="ig-story-tab-btn" role="tab" aria-selected="true" data-story-index="0">Historia 1 · Encuesta</button>
+                    <button type="button" class="ig-story-tab-btn" role="tab" aria-selected="false" data-story-index="1">Historia 2 · FPS 30+</button>
+                    <button type="button" class="ig-story-tab-btn" role="tab" aria-selected="false" data-story-index="2">Historia 3 · Caja</button>
+                  </div>
+                </div>
+
+                <div class="ig-story-carousel-viewport" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Historias de Instagram: Rutina de Skincare">
+                  <div class="ig-story-carousel-track">
+                    <figure class="ig-story-slide">
+                      <img src="img/historia-skincare-1.jpg" alt="Historia 1: ¿Tu rutina de skincare está completa hoy?" />
+                    </figure>
+                    <figure class="ig-story-slide">
+                      <img src="img/historia-skincare-2.jpg" alt="Historia 2: Limpiá, hidratá y usá FPS 30+ cada mañana" />
+                    </figure>
+                    <figure class="ig-story-slide">
+                      <img src="img/historia-skincare-3.jpg" alt="Historia 3: ¿Te ayudamos a elegir según tu piel?" />
+                    </figure>
+                  </div>
+
+                  <button type="button" class="ig-nav-btn ig-story-prev" aria-label="Historia anterior">&#8249;</button>
+                  <button type="button" class="ig-nav-btn ig-story-next" aria-label="Historia siguiente">&#8250;</button>
+                  <div class="ig-counter ig-story-counter" aria-live="polite">1/3</div>
+                </div>
+
+                <div class="ig-dots ig-story-dots" role="tablist" aria-label="Ir a historia"></div>
+
+                <div class="ig-story-card">
+                  <strong style="font-family:var(--font-serif);font-size:1.2rem;">¿Querés armar tu rutina sin gastar de más?</strong>
+                  <p>Secuencia de 3 historias: encuesta de rutina, recordatorio FPS 30+ y caja de preguntas para asesorar por MD.</p>
+                  <span class="ig-story-cta">Respondeme por MD · Test de piel</span>
+                </div>
+              </div>
+            </div>
+            <div class="ig-case-details">
+              <div>
+                <span class="eyebrow eyebrow-wine">Carrusel interactivo · Formato 4:5</span>
+                <h3>Rutina de Skincare en 3 pasos</h3>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Rubro</span>
+                <p style="margin:0;">Skincare / Cosmética y cuidado facial</p>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Objetivo</span>
+                <p style="margin:0;">
+                  Educar a la audiencia sobre una rutina básica efectiva, generar guardados y abrir conversaciones por mensaje directo para asesoramiento personalizado.
+                </p>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Copy</span>
+                <div class="ig-detail-copy">
+                  <p>✨ Tres pasos sencillos pueden marcar la diferencia en tu rutina diaria.</p>
+                  <p>No hace falta una rutina de diez productos para empezar a cuidar tu piel. Lo importante es incorporar tres pasos fundamentales:</p>
+                  <p>🧼 Limpieza: eliminá impurezas y restos de suciedad. 💧 Hidratación: ayudá a mantener la piel suave y equilibrada. ☀️ Protección solar: protegé tu piel de los daños de la radiación UV.</p>
+                  <p>La constancia es la clave para mantener una piel saludable.</p>
+                  <p>¿Ya incorporaste estos tres pasos a tu rutina diaria? Contanos en los comentarios. 💬</p>
+                  <p class="ig-hashtags">#CuidadoDeLaPiel #RutinaFacial #Skincare #TuCuidadoBásico #Cordoba</p>
+                </div>
+              </div>
+
+              <div>
+                <a
+                  href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20carrusel%20de%20skincare%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20gesti%C3%B3n%20de%20Instagram."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wine"
+                >
+                  Consultar por gestión de Instagram
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Grilla Café Alba -->
+          <article class="ig-case-card" id="proyecto-grilla-cafe-alba" data-category="grillas">
+            <div class="ig-media-col">
+              <div class="ig-carousel-wrap">
+                <div
+                  class="ig-carousel-viewport"
+                  tabindex="0"
+                  role="region"
+                  aria-roledescription="carrusel"
+                  aria-label="Grilla de Instagram: Café Alba"
+                >
+                  <div class="ig-carousel-track">
+                    <figure class="ig-slide">
+                      <img src="img/cafe-alba-grilla.jpg" alt="Grilla de Instagram de Café Alba" />
+                    </figure>
+                    <figure class="ig-slide">
+                      <img src="img/cafe-alba-proyecto.jpg" alt="Resumen del proyecto Café Alba: objetivo y qué hice" />
+                    </figure>
+                  </div>
+
+                  <button type="button" class="ig-nav-btn ig-prev" aria-label="Imagen anterior">&#8249;</button>
+                  <button type="button" class="ig-nav-btn ig-next" aria-label="Imagen siguiente">&#8250;</button>
+                  <div class="ig-counter" aria-live="polite">1/2</div>
+                </div>
+
+                <div class="ig-dots" role="tablist" aria-label="Ir a imagen"></div>
+              </div>
+
+              <div class="ig-story-box" id="historias-2">
+                <div class="ig-story-header">
+                  <span class="ig-detail-label" style="margin:0;">Historias</span>
+                  <span class="ig-story-pill">1 Historia</span>
+                </div>
+                <div class="ig-story-media" data-story-slot>
+                  <img src="img/historia-cafe-alba.jpg" alt="Historia de Café Alba: Medialunas calentitas desde las 8" onload="this.parentElement.classList.remove('is-empty')" onerror="this.parentElement.classList.add('is-empty')" />
+                  <div class="ig-story-placeholder">
+                    <strong>Espacio para Historia (9:16)</strong>
+                    <span>Subí la imagen y la vinculamos acá.</span>
+                    <span class="ig-story-file-path">img/historia-cafe-alba.jpg</span>
+                  </div>
+                </div>
+            </div>
+                <div class="ig-story-card">
+                  <strong style="font-family:var(--font-serif);font-size:1.2rem;">Merienda para dos en Café Alba</strong>
+                  <p>Hoy sale café de especialidad + pastelería tibia. Reservá tu mesa antes de las 17 h.</p>
+                  <span class="ig-story-cta">Reservar por WhatsApp</span>
+                </div>
+              </div>
+            <div class="ig-case-details">
+              <div>
+                <span class="eyebrow eyebrow-wine">Grilla de muestra · Cafetería de barrio</span>
+                <h3>Café Alba</h3>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Objetivo</span>
+                <p style="margin:0;">
+                  Que los vecinos la elijan para desayunar y merendar, y que reserven por WhatsApp.
+                </p>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Copy</span>
+                <div class="ig-detail-copy" id="copyCafeAlba">
+                  <p>🤎 En medio de la rutina, siempre hay tiempo para una pausa con sabor a barrio.</p>
+                  <p>Hay lugares donde el café se disfruta sin apuro y cada visita tiene su encanto. ☕</p>
+                  <p>Una cafetería de barrio es ese espacio donde el aroma del café recién preparado se mezcla con algo rico para acompañar. Donde podés hacer una pausa, compartir una charla o regalarte un momento para vos.</p>
+                  <p>Nos gusta cuidar cada detalle: desde lo que servimos hasta la atención que recibís.</p>
+                  <p>📍 ¡Acercate a conocernos y hacé de tu próxima pausa un momento especial!</p>
+                  <p class="ig-hashtags">#CafeteríaDeBarrio #CaféYMomentos #RinconesConEncanto</p>
+                </div>
+              </div>
+
+              <div class="case-actions">
+                <a
+                  href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20la%20grilla%20de%20Caf%C3%A9%20Alba%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20gesti%C3%B3n%20de%20Instagram."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wine"
+                >
+                  Consultar por gestión de Instagram
+                </a>
+                <button type="button" class="btn btn-outline-wine btn-sm" id="btnCopiarCafeAlba">
+                  Copiar copy
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Reel Manicuría / Estética -->
+          <article class="ig-case-card" id="proyecto-reel-manicura" data-category="reels">
+            <div class="ig-media-col">
+              <div class="ig-reel-frame">
+                <video controls preload="metadata" poster="img/reel-manicura-poster.jpg">
+                  <source src="videos/reel-manicura-cordoba.mp4" type="video/mp4" />
+                  <source src="video_1.mp4" type="video/mp4" />
+                  Tu navegador no soporta la reproducción de video.
+                </video>
+              </div>
+
+              <div class="ig-story-box" id="historias-3">
+                <div class="ig-story-header">
+                  <span class="ig-detail-label" style="margin:0;">Historias · Secuencia deslizable</span>
+                  <span class="ig-story-pill">2 Historias</span>
+                </div>
+
+                <div class="ig-story-controls-row" role="tablist" aria-label="Elegir historia de manicuría">
+                  <div class="ig-story-tabs">
+                    <button type="button" class="ig-story-tab-btn" role="tab" aria-selected="true" data-story-index="0">Historia 1 · Encuesta</button>
+                    <button type="button" class="ig-story-tab-btn" role="tab" aria-selected="false" data-story-index="1">Historia 2 · Turno</button>
+                  </div>
+                </div>
+
+                <div class="ig-story-carousel-viewport" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Historias de Instagram: Manicuría en tono nude">
+                  <div class="ig-story-carousel-track">
+                    <figure class="ig-story-slide">
+                      <img src="img/historia-reel-manicura-1.jpg" alt="Historia 1: ¿Te animás a este rosa suave?" />
+                    </figure>
+                    <figure class="ig-story-slide">
+                      <img src="img/historia-reel-manicura-2.jpg" alt="Historia 2: Acabado parejo y brillo que acompaña todos los días · QUIERO MI TURNO" />
+                    </figure>
+                  </div>
+
+                  <button type="button" class="ig-nav-btn ig-story-prev" aria-label="Historia anterior">&#8249;</button>
+                  <button type="button" class="ig-nav-btn ig-story-next" aria-label="Historia siguiente">&#8250;</button>
+                  <div class="ig-counter ig-story-counter" aria-live="polite">1/2</div>
+                </div>
+
+                <div class="ig-dots ig-story-dots" role="tablist" aria-label="Ir a historia"></div>
+
+                <div class="ig-story-card">
+                  <strong style="font-family:var(--font-serif);font-size:1.2rem;">¿Rosa suave o nude clásico?</strong>
+                  <p>Secuencia deslizable de 2 historias: encuesta de tono y cierre con enlace directo para reservar.</p>
+                  <span class="ig-story-cta">QUIERO MI TURNO</span>
+                </div>
+              </div>
+            </div>
+            <div class="ig-case-details">
+              <div>
+                <span class="eyebrow eyebrow-wine">Reel · Conversión y proceso</span>
+                <h3>Manicuría en tono nude: proceso y acabado</h3>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Rubro</span>
+                <p style="margin:0;">Estética / manicuría</p>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Objetivo de la pieza</span>
+                <p style="margin:0;">
+                  Captar la atención en los primeros segundos con un estímulo visual satisfactorio, transmitir prolijidad en el servicio y convertir visualizaciones en consultas de turnos.
+                </p>
+              </div>
+
+              <div>
+                <span class="ig-detail-label">Copy</span>
+                <div class="ig-detail-copy">
+                  <p>Tus manos también merecen ser protagonistas. Mirá este resultado. ✨</p>
+                  <p>Un tono nude que combina con cualquier estilo.<br />Una aplicación cuidada para lograr un acabado uniforme y brillante.<br />Forma, longitud y detalles que realzan la belleza de tus manos.<br />Porque una manicura bien hecha se nota en cada detalle.</p>
+                  <p>¿Te gustaría lucirlas así? 💗 Reservá tu turno por WhatsApp y elegí tu próximo diseño.</p>
+                  <p class="ig-hashtags">#ManicuraCordoba #NailsCordoba #UñasPerfectas #NailStudio #TurnosDisponibles</p>
+                </div>
+              </div>
+
+              <div class="ig-detail-copy">
+                <h4 class="case-block-title">Explicación</h4>
+                <ul class="case-bullets">
+                  <li><strong>Gancho inicial (0:00 a 0:06):</strong> Arranca en plano detalle con la pincelada del esmalte rosa suave sobre la uña natural, acompañada de la frase «Mirá este cambio: un rosa suave, brillo delicado y una forma cuadrada que estiliza las manos» para frenar el scroll y anticipar el resultado.</li>
+                  <li><strong>Desarrollo y valor percibido (0:06 a 0:15):</strong> Muestra el deslizamiento parejo del pincel y luego pasa a las uñas terminadas, reforzando atributos de calidad (acabado prolijo, elegante, simple y luminoso para todos los días) sin recargar la pantalla.</li>
+                  <li><strong>Cierre y llamado a la acción (0:16 a 0:21):</strong> Combina una pregunta directa («¿Te gustó cómo quedó?») con una invitación concreta («Reservá tu turno y elegí tu próximo color») y el cartel final de «Reservá tu turno» para guiar al usuario hacia la reserva.</li>
+                  <li><strong>Tono y recursos:</strong> Voz cercana en voseo argentino, subtítulos centrados en blanco con borde oscuro para asegurar lectura sobre tonos claros y música suave de fondo acorde a una estética delicada.</li>
+                  <li><strong>Rol y herramientas:</strong> Guionado, estructura narrativa, redacción de textos en pantalla, locución y edición en CapCut.</li>
+                </ul>
+              </div>
+
+              <div class="case-actions">
+                <a
+                  href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20reel%20de%20manicur%C3%ADa%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20producci%C3%B3n%20de%20Reels."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wine"
+                >
+                  Consultar por producción de Reels
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Antes y después (@indu.madde) -->
+          <article class="ig-case-card" id="proyecto-antes-despues-indu-madde" data-category="antes-despues">
+            <div class="ig-media-col">
+              <div class="ig-single-image">
+                <img src="img/antes-despues-indu-madde.jpg" alt="Caso de rediseño Antes y Después de @indu.madde" />
+              </div>
+
+              <div class="ig-story-box" id="historias-4">
+                <div class="ig-story-header">
+                  <span class="ig-detail-label" style="margin:0;">Historias</span>
+                  <span class="ig-story-pill">1 Historia</span>
+                </div>
+                <div class="ig-story-media" data-story-slot>
+                  <img src="img/historia-indu-madde.jpg" alt="Historia de @indu.madde: Así cambió @indu.madde · Del feed improvisado a una tienda que vende" onload="this.parentElement.classList.remove('is-empty')" onerror="this.parentElement.classList.add('is-empty')" />
+                  <div class="ig-story-placeholder">
+                    <strong>Espacio para Historia (9:16)</strong>
+                    <span>Subí la imagen y la vinculamos acá.</span>
+                    <span class="ig-story-file-path">img/historia-indu-madde.jpg</span>
+                  </div>
+                </div>
+            </div>
+                <div class="ig-story-card">
+                  <strong style="font-family:var(--font-serif);font-size:1.2rem;">Nueva temporada en @indu.madde</strong>
+                  <p>Moda que te hace bien. Mirá el catálogo completo y consultá disponibilidad al instante.</p>
+                  <span class="ig-story-cta">Ver catálogo y WhatsApp</span>
+                </div>
+              </div>
+            <div class="ig-case-details">
+              <div>
+                <span class="eyebrow eyebrow-wine">Antes y después · Caso de rediseño</span>
+                <h3>@indu.madde</h3>
+              </div>
+
+              <div class="ig-detail-copy">
+                <h4 class="case-block-title">Antes: diagnóstico inicial</h4>
+                <ul class="case-bullets">
+                  <li><strong>Bio poco optimizada para búsqueda y conversión:</strong> el nombre dice solo MADDE INDUMENTARIA (sin palabra clave de rubro en el campo principal) y la descripción es muy escueta (Indumentaria Femenina, Hudson/B.Maritimo., Pedidos por MD.), sin propuesta de valor ni acceso directo a catálogo o WhatsApp.</li>
+                  <li><strong>Historias destacadas desordenadas:</strong> títulos cortados (STOCK IMPOR..., IMPORTADAS ...), una destacada identificada solo con un emoji y portadas fotográficas distintas entre sí.</li>
+                  <li><strong>Feed sin unidad visual:</strong> fotos tipo flat lay sobre piso gris o sillón capitoné, con canastos rosas de fondo y encuadres muy parecidos entre publicaciones, lo que dificulta distinguir colecciones o imaginar la prenda puesta.</li>
+                  <li><strong>Foto de perfil con bajo contraste:</strong> el logo en rosa claro sobre fondo pastel pierde fuerza en tamaño miniatura.</li>
+                </ul>
+              </div>
+
+              <div class="ig-detail-copy">
+                <h4 class="case-block-title">Qué se cambió (estrategia y diseño)</h4>
+                <ul class="case-bullets">
+                  <li><strong>SEO y estructura de bio:</strong> se actualizó el nombre a Indu Madde | Ropa Femenina para facilitar búsquedas y se organizó la bio en cuatro líneas escaneables (propuesta de valor, tipo de prendas, ubicación Hudson | Barrio Marítimo y llamado a la acción hacia WhatsApp).</li>
+                  <li><strong>Camino de compra más corto:</strong> en lugar de derivar todo a mensaje directo (MD), se priorizan botones visibles de WhatsApp y Catálogo.</li>
+                  <li><strong>Identidad visual más consistente:</strong> logo con mayor contraste y aro de marca, paleta cálida y rosada sostenida en etiquetas/placas (como Moda que te hace bien) y grilla más limpia.</li>
+                  <li><strong>Curaduría fotográfica:</strong> se combinan fotos de producto en perchas y doblado con fotografía editorial con modelo, elevando la percepción de calidad de la tienda.</li>
+                </ul>
+              </div>
+
+              <div class="ig-detail-copy">
+                <h4 class="case-block-title">Después: resultado de la propuesta</h4>
+                <ul class="case-bullets">
+                  <li><strong>Primera impresión más clara y confiable:</strong> en pocos segundos se entiende qué vende la marca, dónde está y cómo comprar.</li>
+                  <li><strong>Feed equilibrado:</strong> alternancia entre detalle de texturas/colores, mensaje de marca y prenda puesta, ideal para sostener lanzamientos y temporadas.</li>
+                </ul>
+                <p class="case-note">Propuesta conceptual de rediseño; métricas en pantalla de carácter ilustrativo.</p>
+              </div>
+
+              <div class="case-actions">
+                <a
+                  href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20antes%20y%20despu%C3%A9s%20de%20%40indu.madde%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20redise%C3%B1o%20de%20perfil."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wine"
+                >
+                  Consultar por rediseño de perfil
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="empty-state" id="emptyState">
+            Próximamente voy a sumar proyectos en esta categoría.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="plans-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-wine">Planes mensuales</span>
+          <h2>Encontrá el plan ideal para hacer crecer tu marca.</h2>
+          <p>Soluciones pensadas para acompañar las necesidades de comunicación de cada emprendimiento.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <h3>Plan Básico</h3>
+            <p>Para marcas que necesitan comenzar a organizar su presencia digital.</p>
+            <div class="plan-price">$596.000 ARS</div>
+            <ul class="plan-features">
+              <li>• Planificación mensual de contenido.</li>
+              <li>• 8 publicaciones mensuales.</li>
+              <li>• Diseño de piezas gráficas.</li>
+              <li>• Redacción de copies.</li>
+              <li>• Calendario de publicaciones.</li>
+            </ul>
+            <a href="#contacto" class="btn btn-wine">Quiero este plan</a>
+          </article>
+
+          <article class="plan-card featured">
+            <span class="plan-badge">Más elegido</span>
+            <h3>Plan Intermedio</h3>
+            <p>Para negocios que buscan una presencia digital constante y estratégica.</p>
+            <div class="plan-price">$1.162.000 ARS</div>
+            <ul class="plan-features">
+              <li>• Estrategia mensual de contenido.</li>
+              <li>• 12 publicaciones mensuales.</li>
+              <li>• Diseño de carruseles y piezas gráficas.</li>
+              <li>• 4 Reels mensuales.</li>
+              <li>• Redacción de copies persuasivos.</li>
+              <li>• Calendario de publicaciones.</li>
+              <li>• Gestión de Instagram y Facebook.</li>
+              <li>• Informe mensual de resultados.</li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary">Quiero este plan</a>
+          </article>
+
+          <article class="plan-card">
+            <h3>Plan Premium</h3>
+            <p>Para marcas que buscan una gestión integral y un acompañamiento estratégico.</p>
+            <div class="plan-price">$2.146.000 ARS</div>
+            <ul class="plan-features">
+              <li>• Estrategia digital personalizada.</li>
+              <li>• 16 publicaciones mensuales.</li>
+              <li>• 8 Reels mensuales.</li>
+              <li>• Diseño de carruseles y piezas gráficas.</li>
+              <li>• Redacción estratégica de contenidos.</li>
+              <li>• Gestión de Instagram y Facebook.</li>
+              <li>• Planificación de historias.</li>
+              <li>• Seguimiento de métricas e informe mensual.</li>
+              <li>• Asesoramiento estratégico.</li>
+            </ul>
+            <a href="#contacto" class="btn btn-wine">Quiero este plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Contacto</span>
+          <h2>¿Hacemos crecer tu marca juntos?</h2>
+          <p>Contame sobre tu emprendimiento y diseñemos una estrategia digital que te ayude a alcanzar tus objetivos.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels">
+            <div class="channel-item">
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/5493518189310" target="_blank" rel="noopener noreferrer">+54 9 351 818-9310</a>
+            </div>
+            <div class="channel-item">
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/stefaniarami.cm/" target="_blank" rel="noopener noreferrer">@stefaniarami.cm</a>
+            </div>
+            <div class="channel-item">
+              <strong>Correo electrónico</strong>
+              <a href="mailto:ramistefania.s@gmail.com">ramistefania.s@gmail.com</a>
+            </div>
+            <a href="https://wa.me/5493518189310" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Enviar mensaje por WhatsApp
+            </a>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="field">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" required placeholder="Tu nombre" />
+            </div>
+            <div class="field">
+              <label for="marca">Emprendimiento o marca *</label>
+              <input type="text" id="marca" required placeholder="Nombre de tu marca" />
+            </div>
+            <div class="field">
+              <label for="ig">Instagram o red social</label>
+              <input type="text" id="ig" placeholder="@tumarca" />
+            </div>
+            <div class="field">
+              <label for="servicio">Servicio de interés *</label>
+              <select id="servicio" required>
+                <option value="">Seleccioná una opción</option>
+                <option>Plan Básico ($596.000 ARS)</option>
+                <option>Plan Intermedio ($1.162.000 ARS)</option>
+                <option>Plan Premium ($2.146.000 ARS)</option>
+                <option>Estrategia / Asesoría personalizada</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" required placeholder="Contame sobre tu proyecto"></textarea>
+            </div>
+            <button type="submit" class="btn btn-wine">Enviar consulta</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-family:var(--font-serif);font-size:1.35rem;color:#fff;">Stefania Rami | Community Manager</strong>
+          <p style="margin:0.25rem 0 0;font-size:0.9rem;">Comunicación estratégica, creatividad y contenido con propósito.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#planes">Planes</a>
+          <a href="#contacto">Contacto</a>
+          <a href="https://www.instagram.com/stefaniarami.cm/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/5493518189310" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 Stefania Rami. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Menú móvil
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+
+    // Filtros de proyectos
+    const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
+    const projectCards = Array.from(document.querySelectorAll(".ig-case-card[data-category]"));
+    const emptyState = document.getElementById("emptyState");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.toggle("active", b === btn));
+
+        let visibleCount = 0;
+        const isStoriesFilter = filter === "historias";
+        projectCards.forEach((card) => {
+          const matches = filter === "todos" || isStoriesFilter || card.dataset.category === filter;
+          card.classList.toggle("is-hidden", !matches);
+          card.querySelectorAll(".ig-case-details").forEach((det) => {
+            det.style.display = isStoriesFilter ? "none" : "";
+          });
+          card.querySelectorAll(".ig-carousel-wrap, .ig-single-image, .ig-reel-frame").forEach((media) => {
+            media.style.display = isStoriesFilter ? "none" : "";
+          });
+          if (matches) visibleCount += 1;
+        });
+        document.querySelectorAll(".ig-story-box").forEach((box) => {
+          box.style.outline = isStoriesFilter ? "2px solid var(--bg-wine)" : "none";
+        });
+
+        emptyState.classList.toggle("visible", visibleCount === 0);
+      });
+    });
+
+    // Carruseles interactivos (Skincare y Café Alba)
+    function initCarousel(card) {
+      const viewport = card.querySelector(".ig-carousel-viewport");
+      const track = card.querySelector(".ig-carousel-track");
+      const slides = Array.from(card.querySelectorAll(".ig-slide"));
+      const prevBtn = card.querySelector(".ig-prev");
+      const nextBtn = card.querySelector(".ig-next");
+      const counter = card.querySelector(".ig-counter");
+      const dotsContainer = card.querySelector(".ig-dots");
+
+      if (!viewport || !track || slides.length === 0) return;
+
+      const total = slides.length;
+      let index = 0;
+
+      const dots = slides.map((_, i) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "ig-dot";
+        dot.setAttribute("role", "tab");
+        dot.setAttribute("aria-label", `Ir a imagen ${i + 1}`);
+        dot.addEventListener("click", () => goTo(i));
+        dotsContainer.appendChild(dot);
+        return dot;
+      });
+
+      function updateUI() {
+        track.style.transform = `translate3d(-${index * 100}%, 0, 0)`;
+        counter.textContent = `${index + 1}/${total}`;
+        dots.forEach((dot, i) => dot.setAttribute("aria-selected", String(i === index)));
+      }
+
+      function goTo(nextIndex) {
+        index = (nextIndex + total) % total;
+        updateUI();
+      }
+
+      prevBtn.addEventListener("click", () => goTo(index - 1));
+      nextBtn.addEventListener("click", () => goTo(index + 1));
+
+      viewport.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") goTo(index - 1);
+        if (e.key === "ArrowRight") goTo(index + 1);
+      });
+
+      let startX = 0;
+      let currentX = 0;
+      let isDragging = false;
+
+      viewport.addEventListener("touchstart", (e) => {
+        if (e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        currentX = startX;
+        isDragging = true;
+        track.style.transition = "none";
+      }, { passive: true });
+
+      viewport.addEventListener("touchmove", (e) => {
+        if (!isDragging) return;
+        currentX = e.touches[0].clientX;
+        const deltaX = currentX - startX;
+        const width = viewport.clientWidth || 1;
+        const offsetPercent = (-index * 100) + (deltaX / width) * 100;
+        track.style.transform = `translate3d(${offsetPercent}%, 0, 0)`;
+      }, { passive: true });
+
+      viewport.addEventListener("touchend", () => {
+        if (!isDragging) return;
+        isDragging = false;
+        track.style.transition = "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)";
+        const deltaX = currentX - startX;
+        if (deltaX < -50) goTo(index + 1);
+        else if (deltaX > 50) goTo(index - 1);
+        else updateUI();
+      });
+
+      updateUI();
+    }
+
+    projectCards.forEach(initCarousel);
+
+    // Carruseles deslizables de Historias (Skincare y Manicuría)
+    function initStoryCarouselForBox(boxId) {
+      const box = document.getElementById(boxId);
+      if (!box) return;
+      const viewport = box.querySelector(".ig-story-carousel-viewport");
+      const track = box.querySelector(".ig-story-carousel-track");
+      const slides = Array.from(box.querySelectorAll(".ig-story-slide"));
+      const prevBtn = box.querySelector(".ig-story-prev");
+      const nextBtn = box.querySelector(".ig-story-next");
+      const counter = box.querySelector(".ig-story-counter");
+      const dotsContainer = box.querySelector(".ig-story-dots");
+      const tabBtns = Array.from(box.querySelectorAll(".ig-story-tab-btn"));
+
+      if (!viewport || !track || slides.length === 0) return;
+
+      const total = slides.length;
+      let index = 0;
+
+      const dots = slides.map((_, i) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "ig-dot";
+        dot.setAttribute("role", "tab");
+        dot.setAttribute("aria-label", `Ir a historia ${i + 1}`);
+        dot.addEventListener("click", () => goTo(i));
+        dotsContainer.appendChild(dot);
+        return dot;
+      });
+
+      function updateUI() {
+        track.style.transform = `translate3d(-${index * 100}%, 0, 0)`;
+        if (counter) counter.textContent = `${index + 1}/${total}`;
+        dots.forEach((dot, i) => dot.setAttribute("aria-selected", String(i === index)));
+        tabBtns.forEach((btn, i) => btn.setAttribute("aria-selected", String(i === index)));
+      }
+
+      function goTo(nextIndex) {
+        index = (nextIndex + total) % total;
+        updateUI();
+      }
+
+      prevBtn.addEventListener("click", () => goTo(index - 1));
+      nextBtn.addEventListener("click", () => goTo(index + 1));
+      tabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => goTo(Number(btn.dataset.storyIndex || 0)));
+      });
+
+      viewport.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") goTo(index - 1);
+        if (e.key === "ArrowRight") goTo(index + 1);
+      });
+
+      let startX = 0;
+      let currentX = 0;
+      let isDragging = false;
+
+      viewport.addEventListener("touchstart", (e) => {
+        if (e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        currentX = startX;
+        isDragging = true;
+        track.style.transition = "none";
+      }, { passive: true });
+
+      viewport.addEventListener("touchmove", (e) => {
+        if (!isDragging) return;
+        currentX = e.touches[0].clientX;
+        const deltaX = currentX - startX;
+        const width = viewport.clientWidth || 1;
+        const offsetPercent = (-index * 100) + (deltaX / width) * 100;
+        track.style.transform = `translate3d(${offsetPercent}%, 0, 0)`;
+      }, { passive: true });
+
+      viewport.addEventListener("touchend", () => {
+        if (!isDragging) return;
+        isDragging = false;
+        track.style.transition = "transform 0.35s cubic-bezier(0.22, 1, 0.36, 1)";
+        const deltaX = currentX - startX;
+        if (deltaX < -50) goTo(index + 1);
+        else if (deltaX > 50) goTo(index - 1);
+        else updateUI();
+      });
+
+      updateUI();
+    }
+    initStoryCarouselForBox("historias-1");
+    initStoryCarouselForBox("historias-3");
+
+
+    // Botón para copiar el copy de Café Alba
+    const btnCopiarCafeAlba = document.getElementById("btnCopiarCafeAlba");
+    if (btnCopiarCafeAlba) {
+      btnCopiarCafeAlba.addEventListener("click", async () => {
+        const text = document.getElementById("copyCafeAlba").innerText.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+          const original = btnCopiarCafeAlba.textContent;
+          btnCopiarCafeAlba.textContent = "¡Copy copiado!";
+          setTimeout(() => {
+            btnCopiarCafeAlba.textContent = original;
+          }, 2000);
+        } catch {
+          alert("No se pudo copiar automáticamente. Podés seleccionarlo y copiarlo manualmente.");
+        }
+      });
+    }
+
+    // Envío del formulario por WhatsApp
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value.trim();
+      const marca = document.getElementById("marca").value.trim();
+      const servicio = document.getElementById("servicio").value;
+      const mensaje = document.getElementById("mensaje").value.trim();
+      const text = encodeURIComponent(
+        `Hola Stefania! Soy ${nombre} (${marca}). Me interesa: ${servicio}. ${mensaje}`
+      );
+      window.location.href = `https://wa.me/5493518189310?text=${text}`;
+    });
+  </script>
+</body> 
+</html> 
