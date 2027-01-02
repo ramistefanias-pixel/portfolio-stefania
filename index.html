@@ -38,7 +38,7 @@
       font-family: var(--font-sans);
       background: var(--bg-wine);
       color: var(--text-light);
-      line-height: 1.6;
+      line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
     .container { width: min(1140px, calc(100% - 2.5rem)); margin: 0 auto; }
@@ -115,9 +115,8 @@
     .btn-wine { background: var(--bg-wine); color: var(--surface-white); }
     .btn-wine:hover { background: var(--bg-wine-dark); }
     .btn-outline { border-color: var(--bg-beige); color: var(--surface-white); background: transparent; }
-    .btn-outline:hover { background: rgba(245, 236, 226, 0.14); }
-
-    .hero {
+    .btn-outline:hover { background: rgba(
+      .hero {
       padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(3rem, 6vw, 5rem);
       background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%);
     }
@@ -139,11 +138,11 @@
     .eyebrow-wine { color: var(--bg-wine); }
     h1, h2, h3, h4 { font-family: var(--font-serif); margin-top: 0; line-height: 1.12; }
     .hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: 1.1rem; color: var(--surface-white); }
-    .hero p { color: var(--muted-light); font-size: 1.04rem; max-width: 56ch; margin: 0 0 1.3rem; }
+    .hero p { color: var(--muted-light); font-size: 1.04rem; max-width: 58ch; margin: 0 0 1.3rem; }
     .hero-list {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.45rem 1rem;
+      gap: 0.5rem 1rem;
       padding: 0;
       margin: 0 0 1.9rem;
       list-style: none;
@@ -163,13 +162,14 @@
     .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 
     section { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
-    .section-head { max-width: 680px; margin-bottom: 2.5rem; }
+    .section-head { max-width: 720px; margin-bottom: 2.5rem; }
     .section-head h2 { font-size: clamp(2rem, 3.8vw, 2.9rem); margin-bottom: 0.65rem; }
     .section-head p { margin: 0; }
 
     .about-section { background: var(--bg-beige); color: var(--text-dark); }
     .about-section h2, .about-section h3 { color: var(--bg-wine-dark); }
-    .about-text { max-width: 72ch; margin-bottom: 2.5rem; color: var(--muted-dark); }
+    .about-text { max-width: 74ch; margin-bottom: 2.5rem; color: var(--muted-dark); }
+    .about-text p { margin: 0 0 0.9rem; }
     .steps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
     .step-card {
       background: var(--surface-white);
@@ -212,8 +212,9 @@
     }
     .ig-case-card.is-stacked { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
     .ig-case-card.is-hidden { display: none; }
-    .ig-case-header h3 { font-size: clamp(1.7rem, 2.8vw, 2.2rem); margin-bottom: 0.2rem; color: var(--bg-wine); }
-    .ig-media-col { display: flex; flex-direction: column; gap: 1.15rem; }
+    .ig-case-header h3 { font-size: clamp(1.7rem, 2.8vw, 2.2rem); margin-bottom: 0.25rem; color: var(--bg-wine); }
+    .ig-case-summary { margin: 0.35rem 0 0; color: var(--muted-dark); font-size: 0.96rem; max-width: 72ch; }
+    .ig-media-col { display: flex; flex-direction: column; gap: 1.25rem; }
 
     .ig-carousel-viewport,
     .ig-story-carousel-viewport {
@@ -260,12 +261,12 @@
     .ig-story-tab-btn { padding: 0.25rem 0.65rem; border-radius: 999px; border: 1px solid var(--border-dark); background: var(--surface-white); color: var(--bg-wine-dark); font-size: 0.75rem; font-weight: 700; cursor: pointer; }
     .ig-story-tab-btn[aria-selected="true"] { background: var(--bg-wine); color: var(--surface-white); border-color: var(--bg-wine); }
 
-    .ig-story-box { background: var(--bg-beige); border: 1px solid var(--border-dark); border-radius: 16px; padding: 1rem 1.15rem; }
+    .ig-story-box { background: var(--bg-beige); border: 1px solid var(--border-dark); border-radius: 16px; padding: 1.15rem 1.25rem; }
     .ig-story-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.65rem; }
     .ig-story-pill { display: inline-block; padding: 0.2rem 0.65rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: var(--bg-wine); color: var(--surface-white); }
-    .ig-story-card { background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%); color: var(--surface-white); border-radius: 14px; padding: 1.15rem; display: flex; flex-direction: column; gap: 0.6rem; margin-top: 0.65rem; }
-    .ig-story-card p { margin: 0; font-size: 0.9rem; color: var(--muted-light); }
-    .ig-story-cta { display: inline-block; align-self: flex-start; padding: 0.35rem 0.8rem; border-radius: 999px; background: var(--bg-beige); color: var(--bg-wine-dark); font-size: 0.78rem; font-weight: 700; }
+    .ig-story-card { background: linear-gradient(160deg, var(--bg-wine) 0%, var(--bg-wine-dark) 100%); color: var(--surface-white); border-radius: 14px; padding: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.7rem; }
+    .ig-story-card p { margin: 0; font-size: 0.92rem; color: var(--muted-light); }
+    .ig-story-cta { display: inline-block; align-self: flex-start; padding: 0.4rem 0.9rem; border-radius: 999px; background: var(--bg-beige); color: var(--bg-wine-dark); font-size: 0.8rem; font-weight: 700; }
 
     .ig-nav-btn {
       position: absolute;
@@ -289,12 +290,12 @@
     .ig-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; background: rgba(109, 27, 42, 0.24); cursor: pointer; }
     .ig-dot[aria-selected="true"] { width: 24px; background: var(--bg-wine); }
 
-    .ig-case-details { display: flex; flex-direction: column; gap: 1.1rem; }
+    .ig-case-details { display: flex; flex-direction: column; gap: 1.15rem; }
     .ig-case-details h3 { font-size: clamp(1.7rem, 2.8vw, 2.2rem); margin-bottom: 0.2rem; color: var(--bg-wine); }
-    .ig-detail-label { display: block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted-dark); margin-bottom: 0.25rem; }
-    .ig-detail-copy { background: var(--bg-beige); border: 1px solid var(--border-dark); border-radius: 14px; padding: 1rem 1.15rem; font-size: 0.93rem; color: var(--text-dark); display: flex; flex-direction: column; gap: 0.55rem; }
+    .ig-detail-label { display: block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted-dark); margin-bottom: 0.3rem; }
+    .ig-detail-copy { background: var(--bg-beige); border: 1px solid var(--border-dark); border-radius: 14px; padding: 1.15rem 1.25rem; font-size: 0.94rem; color: var(--text-dark); display: flex; flex-direction: column; gap: 0.65rem; }
     .ig-detail-copy p { margin: 0; }
-    .ig-hashtags { color: var(--bg-wine); font-weight: 600; font-size: 0.88rem; word-break: break-word; }
+    .ig-hashtags { color: var(--bg-wine); font-weight: 600; font-size: 0.89rem; word-break: break-word; }
     .case-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
 
     .empty-state { display: none; background: rgba(255, 255, 255, 0.08); border: 1px dashed var(--border-light); border-radius: 18px; padding: 2.5rem 1.5rem; text-align: center; color: var(--bg-beige); }
@@ -364,13 +365,14 @@
         <div>
           <span class="eyebrow">Stefania Rami · Community Manager</span>
           <h1>Transformo ideas en estrategias digitales que conectan marcas con personas.</h1>
-          <p>Ayudo a emprendimientos y marcas a construir una presencia digital profesional, ordenar sus redes sociales y convertir seguidores en oportunidades de venta.</p>
+          <p>Ayudo a emprendimientos y marcas a construir una presencia digital profesional, ordenar sus redes sociales y convertir seguidores en oportunidades de venta reales, sosteniendo una estética coherente y mensajes claros en cada punto de contacto.</p>
           <ul class="hero-list">
             <li>Estrategia de contenidos</li>
             <li>Gestión de Instagram y Facebook</li>
             <li>Diseño de publicaciones y Reels</li>
             <li>Redacción de textos persuasivos</li>
             <li>Organización y planificación de redes</li>
+            <li>Secuencias de historias y conversión</li>
           </ul>
           <div class="hero-actions">
             <a href="#portfolio" class="btn btn-primary">Ver mi portfolio</a>
@@ -390,25 +392,25 @@
           <h2>Detrás de cada marca, hay una historia que merece ser contada.</h2>
         </div>
         <div class="about-text">
-          <p>¡Hola! Soy Stefania, Community Manager. Me apasiona la comunicación digital, la creatividad y el desarrollo de estrategias que ayudan a las marcas a crecer en redes sociales.</p>
-          <p>Mi objetivo es acompañar a emprendimientos y negocios a comunicar mejor lo que hacen, conectar con su público y construir una identidad digital coherente y profesional.</p>
-          <p>Trabajo combinando estrategia, creatividad y planificación para que cada contenido tenga un propósito.</p>
+          <p>¡Hola! Soy Stefania, Community Manager en Córdoba Capital. Me apasiona la comunicación digital, la creatividad y el desarrollo de estrategias que ayudan a las marcas a crecer en redes sociales con identidad propia.</p>
+          <p>Mi objetivo es acompañar a emprendimientos, comercios locales y profesionales a comunicar mejor lo que hacen, resolver objeciones frecuentes de su público y construir una presencia digital coherente que acompañe el proceso comercial.</p>
+          <p>Trabajo combinando diagnóstico, curaduría visual, redacción estratégica y planificación mensual para que cada publicación, carrusel, Reel o secuencia de historias cumpla un rol concreto dentro del embudo.</p>
         </div>
         <div class="steps-grid">
           <article class="step-card">
             <span class="step-num">01.</span>
             <h3>Diagnóstico inicial</h3>
-            <p>Analizo tu marca, objetivos, público, competencia y situación actual de tus redes sociales.</p>
+            <p>Analizo tu marca, propuesta de valor, objetivos comerciales, público objetivo, competencia y estado actual del perfil, la grilla, las historias destacadas y los canales de consulta.</p>
           </article>
           <article class="step-card">
             <span class="step-num">02.</span>
             <h3>Estrategia y creación de contenido</h3>
-            <p>Diseño un calendario de publicaciones y desarrollo contenidos alineados con la identidad y objetivos de tu negocio.</p>
+            <p>Diseño un calendario editorial mensual y desarrollo carruseles, Reels, grillas, copies persuasivos y secuencias de historias alineados con la estética y las metas de tu negocio.</p>
           </article>
           <article class="step-card">
             <span class="step-num">03.</span>
             <h3>Seguimiento y optimización</h3>
-            <p>Evaluamos resultados mediante métricas, identificamos oportunidades de mejora y ajustamos la estrategia.</p>
+            <p>Evaluamos alcance, retención, guardados, respuestas a historias y consultas por WhatsApp o MD para detectar qué formatos convierten mejor y ajustar la planificación del mes siguiente.</p>
           </article>
         </div>
       </div>
@@ -419,7 +421,7 @@
         <div class="section-head">
           <span class="eyebrow">Trabajos destacados</span>
           <h2>Creatividad con estrategia. Contenido con propósito.</h2>
-          <p>Una selección de propuestas y trabajos que reflejan mi enfoque de comunicación digital.</p>
+          <p>Una selección de propuestas, piezas editoriales y flujos de conversión que reflejan mi enfoque de comunicación digital.</p>
         </div>
 
         <div class="filters" role="tablist" aria-label="Filtrar proyectos">
@@ -436,6 +438,7 @@
             <div class="ig-case-header">
               <span class="eyebrow eyebrow-wine">Carrusel interactivo · Formato 4:5</span>
               <h3>Rutina de Skin Care en 3 pasos</h3>
+              <p class="ig-case-summary">Pieza educativa y de guardado diseñada para simplificar el cuidado facial diario, reducir dudas sobre el orden de aplicación y derivar consultas personalizadas por mensaje directo.</p>
             </div>
             <div class="ig-media-col">
               <div class="ig-carousel-wrap">
@@ -456,10 +459,12 @@
               <div>
                 <span class="ig-detail-label">Copy propuesto para la publicación</span>
                 <div class="ig-detail-copy">
-                  <p>Tres pasos sencillos pueden marcar la diferencia en tu rutina diaria.</p>
-                  <p>🧼 Limpieza: retira impurezas y exceso de grasa sin resecar.<br>💧 Hidratación: aporta agua y confort a la barrera cutánea.<br>☀️ Protección solar: FPS 30+ todos los días, incluso nublado, reaplicando cada 2 a 3 horas.</p>
-                  <p>Guardá este carrusel para consultarlo cuando armes tu rutina y escribinos por mensaje privado si querés orientación según tu piel.</p>
-                  <p class="ig-hashtags">#CuidadoDeLaPiel #RutinaFacial #Skincare #FPS30 #Cordoba</p>
+                  <p>Tres pasos sencillos pueden marcar la diferencia en tu rutina diaria sin necesidad de llenar el tocador con diez productos distintos.</p>
+                  <p>🧼 <strong>Limpieza:</strong> retira impurezas, restos de maquillaje y exceso de grasa acumulada sin resecar ni alterar la barrera cutánea.</p>
+                  <p>💧 <strong>Hidratación:</strong> aporta agua, elasticidad y confort para mantener la piel equilibrada durante toda la jornada.</p>
+                  <p>☀️ <strong>Protección solar:</strong> FPS 30+ todos los días del año —incluso en días nublados o de trabajo en interiores con exposición a pantallas—, reaplicando cada 2 a 3 horas según actividad.</p>
+                  <p>Guardá este carrusel para consultarlo cuando armes o revises tu rutina, compartilo con alguien que necesite ordenarla y escribinos por mensaje privado si querés orientación según tu tipo de piel.</p>
+                  <p class="ig-hashtags">#CuidadoDeLaPiel #RutinaFacial #Skincare #FPS30 #EducacionDigital #Cordoba</p>
                 </div>
               </div>
               <div class="ig-story-box" id="historias-1">
@@ -486,9 +491,9 @@
                 </div>
                 <div class="ig-dots ig-story-dots" role="tablist"></div>
                 <div class="ig-story-card">
-                  <p><strong>Historia 1 (Encuesta):</strong> ¿Ya completaste tu rutina de skin care hoy? · Opciones: <em>Sí, al día</em> / <em>Me falta el FPS</em>.</p>
-                  <p><strong>Historia 2 (Paso a paso + enlace):</strong> Limpieza suave, hidratación y FPS 30+ por la mañana. Tocá para ver el carrusel completo.</p>
-                  <p><strong>Historia 3 (Caja de preguntas):</strong> ¿En qué te gustaría que te ayude según tu piel? Respondé directo por MD.</p>
+                  <p><strong>Historia 1 — Apertura y encuesta (retención rápida):</strong> ¿Ya completaste tu rutina de skin care hoy? · Opciones: <em>Sí, al día</em> / <em>Me falta el FPS</em>. Objetivo: activar respuesta inmediata y segmentar a quienes necesitan reposición o guía.</p>
+                  <p><strong>Historia 2 — Desarrollo paso a paso y enlace al carrusel:</strong> Limpieza suave, hidratación y FPS 30+ por la mañana, con recordatorio de reaplicación. Incluye sticker/enlace directo al carrusel para sumar guardados.</p>
+                  <p><strong>Historia 3 — Cierre con caja de preguntas y derivación:</strong> ¿En qué te gustaría que te ayude según tu piel (textura, brillo, sensibilidad o constancia)? Respondé directo por MD para recibir una recomendación orientativa.</p>
                   <a href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20quiero%20consultar%20por%20contenido%20de%20skin%20care." target="_blank" rel="noopener noreferrer" class="ig-story-cta">Consultar por MD</a>
                 </div>
               </div>
@@ -502,6 +507,7 @@
             <div class="ig-case-header">
               <span class="eyebrow eyebrow-wine">Grilla de muestra · Cafetería de barrio</span>
               <h3>Café Alba</h3>
+              <p class="ig-case-summary">Propuesta visual y editorial pensada para posicionar a Café Alba como punto de encuentro cotidiano en el barrio, combinando fotos de producto en luz natural, cartas semanales y reservas ágiles por WhatsApp.</p>
             </div>
             <div class="ig-media-col">
               <div class="ig-single-image">
@@ -511,9 +517,10 @@
                 <span class="ig-detail-label">Copy propuesto para la publicación</span>
                 <div class="ig-detail-copy" id="copyCafeAlba">
                   <p>🤎 En medio de la rutina, siempre hay tiempo para una pausa con sabor a barrio.</p>
-                  <p>Desde las 8 te esperamos en Café Alba con café recién hecho, pastelería artesanal y medialunas calentitas para desayunos y meriendas. ☕</p>
-                  <p>Reservá tu mesa o consultá la carta del día por WhatsApp.</p>
-                  <p class="ig-hashtags">#CafeteriaDeBarrio #CafeYMomentos #CafeAlba #Cordoba</p>
+                  <p>Desde las 8 te esperamos en Café Alba con café recién hecho, pastelería artesanal, tortas del día y medialunas calentitas ideales para desayunos tranquilos, meriendas compartidas o tardes de trabajo.</p>
+                  <p>Cada semana renovamos opciones de temporada y promos pensadas para vecinos y clientes habituales, manteniendo una experiencia cálida desde el primer mensaje. ☕</p>
+                  <p>Reservá tu mesa, consultá la carta del día o pedí tu box por WhatsApp.</p>
+                  <p class="ig-hashtags">#CafeteriaDeBarrio #CafeYMomentos #CafeAlba #DesayunosYmeriendas #Cordoba</p>
                 </div>
               </div>
               <div class="ig-story-box" id="historias-2">
@@ -529,7 +536,7 @@
                   </div>
                 </div>
                 <div class="ig-story-card">
-                  <p><strong>Historia (Merienda y reservas):</strong> Tortas del día y promos semanales con invitación directa a reservar por WhatsApp.</p>
+                  <p><strong>Historia — Merienda del día y reservas directas:</strong> Presentación vertical de las tortas disponibles y promociones semanales con jerarquía tipográfica legible, horario de atención y botón/enlace directo a WhatsApp para asegurar mesa sin fricción.</p>
                   <a href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20me%20gust%C3%B3%20la%20propuesta%20de%20Caf%C3%A9%20Alba." target="_blank" rel="noopener noreferrer" class="ig-story-cta">Reservar por WhatsApp</a>
                 </div>
               </div>
@@ -567,11 +574,20 @@
                   <div class="ig-counter ig-story-counter" aria-live="polite">1/2</div>
                 </div>
                 <div class="ig-dots ig-story-dots" role="tablist"></div>
+                <div class="ig-story-card">
+                  <p><strong>Historia 1 — Prueba social y detalle del acabado:</strong> Primer plano del esmaltado nude prolijo y duración estimada para reforzar confianza antes de pedir turno.</p>
+                  <p><strong>Historia 2 — Llamado a reserva:</strong> Cierre directo con enlace <em>QUIERO MI TURNO</em> para convertir visualizaciones del Reel en agendas confirmadas.</p>
+                </div>
               </div>
             </div>
             <div class="ig-case-details">
               <span class="eyebrow eyebrow-wine">Reel · Conversión y proceso</span>
               <h3>Manicuría en tono nude: proceso y acabado</h3>
+              <div class="ig-detail-copy">
+                <p>Pieza audiovisual breve enfocada en higiene, preparación de cutícula, nivelación y terminación limpia en tonos nude atemporales.</p>
+                <p>El guion prioriza un gancho visual en los primeros segundos, cortes ágiles sobre el paso a paso y un cierre orientado a agenda para transformar visitas locales en turnos concretos.</p>
+                <p class="ig-hashtags">#Manicuria #NailArtNude #EsteticaCordoba #ReelsQueVenden</p>
+              </div>
               <div class="case-actions">
                 <a href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20reel%20de%20manicur%C3%ADa." target="_blank" rel="noopener noreferrer" class="btn btn-wine">Consultar por producción de Reels</a>
               </div>
@@ -587,6 +603,11 @@
             <div class="ig-case-details">
               <span class="eyebrow eyebrow-wine">Antes y después · Caso de rediseño</span>
               <h3>@indu.madde</h3>
+              <div class="ig-detail-copy">
+                <p>Rediseño de perfil orientado a indumentaria femenina: se ordenó la biografía con propuesta de valor clara, se unificó la estética de la grilla y se estructuró el recorrido hacia consultas por WhatsApp.</p>
+                <p>El objetivo fue pasar de publicaciones dispersas a un catálogo visual reconocible que facilite comparar prendas y cerrar compras con mayor rapidez.</p>
+                <p class="ig-hashtags">#RediseñoDePerfil #IndumentariaFemenina #AntesYDespues #CommunityManager</p>
+              </div>
               <div class="case-actions">
                 <a href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20redise%C3%B1o%20de%20%40indu.madde." target="_blank" rel="noopener noreferrer" class="btn btn-wine">Consultar por rediseño de perfil</a>
               </div>
@@ -603,25 +624,41 @@
         <div class="section-head">
           <span class="eyebrow eyebrow-wine">Planes mensuales</span>
           <h2>Encontrá el plan ideal para hacer crecer tu marca.</h2>
+          <p>Propuestas escalables según el volumen de contenidos, formatos audiovisuales y nivel de acompañamiento que necesite tu negocio.</p>
         </div>
         <div class="plans-grid">
           <article class="plan-card">
             <h3>Plan Básico</h3>
+            <p>Ideal para ordenar la presencia digital y sostener constancia semanal.</p>
             <div class="plan-price">$596.000 ARS</div>
-            <ul class="plan-features"><li>• 8 publicaciones mensuales</li><li>• Calendario y copies</li></ul>
+            <ul class="plan-features">
+              <li>• 8 publicaciones mensuales (carruseles o piezas estáticas)</li>
+              <li>• Calendario editorial y redacción de copies</li>
+              <li>• Curaduría estética alineada a tu marca</li>
+            </ul>
             <a href="#contacto" class="btn btn-wine">Quiero este plan</a>
           </article>
           <article class="plan-card featured">
             <span class="plan-badge">Más elegido</span>
             <h3>Plan Intermedio</h3>
+            <p>Pensado para marcas que buscan mayor alcance, Reels y seguimiento mensual.</p>
             <div class="plan-price">$1.162.000 ARS</div>
-            <ul class="plan-features"><li>• 12 publicaciones + 4 Reels</li><li>• Informe mensual</li></ul>
+            <ul class="plan-features">
+              <li>• 12 publicaciones mensuales + 4 Reels</li>
+              <li>• Secuencias de historias estratégicas</li>
+              <li>• Informe mensual de métricas y optimización</li>
+            </ul>
             <a href="#contacto" class="btn btn-primary">Quiero este plan</a>
           </article>
           <article class="plan-card">
             <h3>Plan Premium</h3>
+            <p>Gestión integral para acelerar conversión, comunidad y campañas.</p>
             <div class="plan-price">$2.146.000 ARS</div>
-            <ul class="plan-features"><li>• 16 publicaciones + 8 Reels</li><li>• Gestión integral</li></ul>
+            <ul class="plan-features">
+              <li>• 16 publicaciones mensuales + 8 Reels</li>
+              <li>• Gestión integral de grilla, historias y llamados a la acción</li>
+              <li>• Revisión estratégica continua de rendimiento</li>
+            </ul>
             <a href="#contacto" class="btn btn-wine">Quiero este plan</a>
           </article>
         </div>
@@ -633,6 +670,7 @@
         <div class="section-head">
           <span class="eyebrow">Contacto</span>
           <h2>¿Hacemos crecer tu marca juntos?</h2>
+          <p>Contame en qué etapa está tu emprendimiento y te preparo una propuesta a medida.</p>
         </div>
         <div class="contact-grid">
           <div class="contact-channels">
