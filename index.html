@@ -403,6 +403,17 @@
       align-items: start;
     }
 
+    .ig-case-card.is-stacked {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.35rem;
+    }
+
+    .ig-case-header h3 {
+      font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+      margin-bottom: 0.2rem;
+      color: var(--bg-wine);
+    }
+
     .ig-case-card.is-hidden {
       display: none;
     }
@@ -1172,7 +1183,12 @@
 
         <div class="projects-list">
           <!-- Proyecto 1: Carrusel Interactivo 4:5 -->
-          <article class="ig-case-card" id="proyecto-carrusel-skincare" data-category="carruseles">
+          <article class="ig-case-card is-stacked" id="proyecto-carrusel-skincare" data-category="carruseles">
+            <div class="ig-case-header">
+              <span class="eyebrow eyebrow-wine">Carrusel interactivo · Formato 4:5</span>
+              <h3>Rutina de Skin Care en 3 pasos</h3>
+            </div>
+
             <div class="ig-media-col">
               <div class="ig-carousel-wrap">
                 <div
@@ -1180,7 +1196,7 @@
                   tabindex="0"
                   role="region"
                   aria-roledescription="carrusel"
-                  aria-label="Carrusel de Instagram: Rutina de Skincare en 3 pasos"
+                  aria-label="Carrusel de Instagram: Rutina de Skin Care en 3 pasos"
                 >
                   <div class="ig-carousel-track">
                     <figure class="ig-slide">
@@ -1275,22 +1291,16 @@
                 <p><strong>Caja de preguntas:</strong> Invita a contar qué paso cuesta más sostener y ofrece ayuda según el tipo de piel, habilitando respuestas directas para asesoramiento por mensaje privado.</p>
               </div>
             </div>
-            <div class="ig-case-details">
-              <div>
-                <span class="eyebrow eyebrow-wine">Carrusel interactivo · Formato 4:5</span>
-                <h3>Rutina de Skincare en 3 pasos</h3>
-              </div>
 
-              <div>
-                <a
-                  href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20carrusel%20de%20skincare%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20gesti%C3%B3n%20de%20Instagram."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-wine"
-                >
-                  Consultar por gestión de Instagram
-                </a>
-              </div>
+            <div class="case-actions">
+              <a
+                href="https://wa.me/5493518189310?text=Hola%20Stefania%2C%20vi%20el%20carrusel%20de%20skincare%20en%20tu%20portafolio%20y%20quiero%20consultar%20por%20gesti%C3%B3n%20de%20Instagram."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wine"
+              >
+                Consultar por gestión de Instagram
+              </a>
             </div>
           </article>
 
